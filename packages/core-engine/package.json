@@ -1,0 +1,14 @@
+{
+  "name": "@ethernion/core-engine",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ethernion/schema": "0.2.0"
+  }
+}
